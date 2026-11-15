@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -29,6 +30,15 @@ ifndef::env-github[]
 
 Post-process PlantUML/Kroki SVG into Themed SVG (adaptive + host) with webCompatibility normalization.
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
