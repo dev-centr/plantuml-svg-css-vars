@@ -1,5 +1,11 @@
 = Changelog
 
+== 2026-12-04
+
+=== npm scope for Themed SVG
+
+* The Themed SVG dependency is `@devcentr/themed-svg` `^0.2.3`.
+
 == 2026-11-15
 
 === README contents list
@@ -19,5 +25,5 @@
 
 == 2026-09-15 -- 0.1.0 initial release
 
-* PlantUML/Kroki SVG adapter for `@dev-centr/themed-svg`: normalize for web, sequence/component binding profiles, dual adaptive+host CLI.
+* PlantUML/Kroki SVG adapter for `@devcentr/themed-svg`: normalize for web, sequence/component binding profiles, dual adaptive+host CLI.
 * See xref:changelog-details/2026-09-15-initial.adoc[Detailed changelog].

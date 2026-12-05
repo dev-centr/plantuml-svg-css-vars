@@ -1,4 +1,4 @@
-import type { SvgBinding } from '@dev-centr/themed-svg';
+import type { SvgBinding } from '@devcentr/themed-svg';
 
 function sheet(
   selector: string,

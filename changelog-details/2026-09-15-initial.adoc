@@ -4,7 +4,7 @@
 == Why
 
 Kroki already renders PlantUML to SVG, but fixed-color `<img>` assets do not follow a site dark-mode toggle.
-This adapter mirrors `@dev-centr/mermaid-svg-css-vars` for PlantUML.
+This adapter mirrors `@devcentr/mermaid-svg-css-vars` for PlantUML.
 
 == Change
 

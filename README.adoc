@@ -43,7 +43,7 @@ toc::[]
 == About The Project
 
 PlantUML adapter for the generator-neutral https://github.com/dev-centr/themed-svg[Themed SVG] standard.
-Sibling of https://github.com/dev-centr/mermaid-svg-css-vars[`@dev-centr/mermaid-svg-css-vars`].
+Sibling of https://github.com/dev-centr/mermaid-svg-css-vars[`@devcentr/mermaid-svg-css-vars`].
 
 Kroki/PlantUML already emit SVG. This package:
 
@@ -105,7 +105,7 @@ Helper profiles: `plantumlSequenceBindings()`, `plantumlComponentBindings()`, `p
 ++++
 == Built With
 
-* https://github.com/dev-centr/themed-svg[@dev-centr/themed-svg]
+* https://github.com/dev-centr/themed-svg[@devcentr/themed-svg]
 * TypeScript / Node.js 20+
 
 ++++

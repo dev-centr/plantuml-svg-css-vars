@@ -1,6 +1,6 @@
 {
   "name": "@dev-centr/plantuml-svg-css-vars",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Post-process PlantUML/Kroki SVG through Themed SVG (adaptive + host) with webCompatibility normalization.",
   "type": "module",
   "license": "MIT",
@@ -61,6 +61,6 @@
   },
   "packageManager": "pnpm@10.11.0",
   "dependencies": {
-    "@dev-centr/themed-svg": "^0.2.3"
+    "@devcentr/themed-svg": "^0.2.3"
   }
 }

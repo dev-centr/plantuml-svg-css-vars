@@ -4,7 +4,7 @@ import {
   type ThemedSvgManifest,
   type TransformOptions,
   type TransformResult,
-} from '@dev-centr/themed-svg';
+} from '@devcentr/themed-svg';
 import { preparePlantumlSvgForWeb } from './prepare.js';
 
 export type DualOutputKind = 'standalone-adaptive' | 'host';
@@ -28,7 +28,7 @@ export interface PrepareThemedPlantumlOptions extends TransformOptions {
 
 /**
  * Seed `#themed-svg-bindings` with concrete light-preset declarations so
- * `@dev-centr/themed-svg` stylesheet bindings have rules to rewrite to `var()`.
+ * `@devcentr/themed-svg` stylesheet bindings have rules to rewrite to `var()`.
  */
 export function seedThemedBindingsStyle(
   svg: string,
@@ -127,4 +127,4 @@ export type {
   ThemedSvgManifest,
   TransformOptions,
   TransformResult,
-} from '@dev-centr/themed-svg';
+} from '@devcentr/themed-svg';
