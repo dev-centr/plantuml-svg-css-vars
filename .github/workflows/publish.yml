@@ -40,6 +40,10 @@ jobs:
         run: |
           name="$(node -p "require('./package.json').name")"
           version="$(node -p "require('./package.json').version")"
+          if [[ "$name" != @devcentr/* ]]; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           escaped="${name//@/%40}"
           escaped="${escaped//\//%2F}"
           if curl --fail --silent --output /dev/null \
